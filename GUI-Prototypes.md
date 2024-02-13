@@ -1,0 +1,5 @@
+- File Upload
+- Displays Key, Chords, Suggested Scale
+    - Click to view chord voicings *(not sure about different tunings, if we want to set the tunings ourself or have a )
+    - Select scale
+- Page that shows the fretboard (24 fret) with highlight circles on the notes in the scale 
